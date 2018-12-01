@@ -4,7 +4,7 @@ so this is list of problems ...
 - whole code is just "ifed" and is looping in main loop, need to have timer based refresh of cluster independent of othe part of code
 - KWP "lib" is NewSoftwareSerial dependent:
  - 5b comunication use direct manipulation of TX pin - shoud be called and after that serial should be inicialized
- - 10400 is unsuported by Software
+ - 10400 is unsuported by SoftwareSerial:
    - softwareserial:
      https://www.arduino.cc/en/Reference/SoftwareSerialBegin
      Supported baud rates are 300, 600, 1200, 2400, 4800, 9600, 14400, 19200, 28800, 31250, 38400, 57600, and 115200. 
